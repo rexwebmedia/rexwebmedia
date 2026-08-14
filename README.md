@@ -126,8 +126,6 @@ Technology changes quickly, so I'm constantly exploring new tools and approaches
 
 ---
 
-## 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=rexwebmedia&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rexwebmedia&rank_icon=percentile&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&disable_animations=true&theme=react" alt="GitHub Stats" />
 </div>
